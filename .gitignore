@@ -1,0 +1,22 @@
+# .gitignore
+
+# --- Umum ---
+.DS_Store
+
+# --- Node.js / React Frontend ---
+/node_modules
+/build
+.env.local
+
+# --- Python / FastAPI Backend ---
+__pycache__/
+*.pyc
+.env
+.venv
+/venv
+
+# --- FILE RAHASIA DAN KREDENSIAL CLOUD ---
+# JANGAN PERNAH UNGGAH KUNCI GOOGLE CLOUD ANDA!
+# Ganti "nama-kunci-anda.json" dengan nama file JSON yang Anda unduh
+*.json 
+nama-kunci-anda.json
